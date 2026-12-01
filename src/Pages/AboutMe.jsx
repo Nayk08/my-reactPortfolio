@@ -1,6 +1,6 @@
 import { FiArrowRight, FiDownload } from "react-icons/fi";
 import { socials } from "../data/data.js";
-import img from "../assets/Gemini_Generated_Image_qzq4ikqzq4ikqzq4.png";
+import img from "../assets/profile.jpg";
 import resume from "../assets/Resume/Kyan_Villarin_Resume.pdf";
 
 export default function AboutMe() {
@@ -18,9 +18,9 @@ export default function AboutMe() {
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-zinc-400">
-            IT student and aspiring React developer. I build full-stack web
-            applications with React, Node.js and PostgreSQL, and I care about
-            clean, functional interfaces that are easy to use.
+            IT graduate and junior web developer. I build full-stack web apps
+            with React, Node.js and SQL databases, and I'm now learning
+            TypeScript. Looking for my first developer role.
           </p>
 
           <div className="mt-10 grid gap-3 sm:flex sm:flex-wrap sm:items-center">

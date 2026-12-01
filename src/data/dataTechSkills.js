@@ -2,6 +2,7 @@ import {
   SiHtml5,
   SiCss3,
   SiJavascript,
+  SiTypescript,
   SiReact,
   SiTailwindcss,
   SiBootstrap,
@@ -11,6 +12,7 @@ import {
   SiCodeigniter,
   SiCsharp,
   SiPostgresql,
+  SiMysql,
   SiMicrosoftsqlserver,
   SiGithub,
   SiOpenai,
@@ -29,6 +31,7 @@ export const myTechSkills = [
   { id: 1, icon: SiHtml5, color: "#E34F26", title: "HTML", category: "Frontend", status: "Intermediate" },
   { id: 2, icon: SiCss3, color: "#1572B6", title: "CSS", category: "Frontend", status: "Intermediate" },
   { id: 3, icon: SiJavascript, color: "#F7DF1E", title: "JavaScript", category: "Frontend", status: "Intermediate" },
+  { id: 18, icon: SiTypescript, color: "#3178C6", title: "TypeScript", category: "Frontend", status: "Beginner" },
   { id: 4, icon: SiReact, color: "#61DAFB", title: "React", category: "Frontend", status: "Intermediate" },
   { id: 5, icon: SiTailwindcss, color: "#06B6D4", title: "Tailwind CSS", category: "Frontend", status: "Intermediate" },
   { id: 6, icon: SiBootstrap, color: "#7952B3", title: "Bootstrap", category: "Frontend", status: "Intermediate" },
@@ -41,6 +44,7 @@ export const myTechSkills = [
   { id: 12, icon: FaJava, color: "#F89820", title: "Java", category: "Backend & Desktop", status: "Beginner" },
 
   { id: 13, icon: SiPostgresql, color: "#4169E1", title: "PostgreSQL", category: "Databases", status: "Intermediate" },
+  { id: 19, icon: SiMysql, color: "#4479A1", title: "MySQL", category: "Databases", status: "Beginner" },
   { id: 14, icon: SiMicrosoftsqlserver, color: "#CC2927", title: "SQL Server (SSMS)", category: "Databases", status: "Intermediate" },
 
   { id: 15, icon: SiGithub, color: "#FFFFFF", title: "Git & GitHub", category: "Tools & AI", status: "Intermediate" },
